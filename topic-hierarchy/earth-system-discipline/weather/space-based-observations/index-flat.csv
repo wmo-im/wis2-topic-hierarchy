@@ -119,6 +119,29 @@ fy-3g,haoc,Feng Yun 3G (FY-3G),High Accuracy On-board Calibrator (HAOC),Operatio
 fy-3g,mwri-rm,Feng Yun 3G (FY-3G),Micro-Wave Radiation Imager for the Rainfall Mission (MWRI-RM),Operational
 fy-3g,pmai,Feng Yun 3G (FY-3G),Short-wave Infrared Polarized Multi-Angle Imager (PMAI),Operational
 fy-3g,pmr,Feng Yun 3G (FY-3G),Precipitation Measurement Radar (PMR),Operational
+fy-3h,gas-2,Feng-Yun 3H (FY-3H),Greenhouse-gases Absorption Spectrometer - 2 (GAS-2),Operational
+fy-3h,gnos-2,Feng-Yun 3H (FY-3H),GNSS Radio Occultation Sounder - 2 (GNOS-2),Operational
+fy-3h,hiras-2,Feng-Yun 3H (FY-3H),Hyperspectral Infrared Atmospheric Sounder - 2 (HIRAS-2),Operational
+fy-3h,mersi-3,Feng-Yun 3H (FY-3H),Medium Resolution Spectral Imager - 3 (MERSI-3),Operational
+fy-3h,mwhs-2,Feng-Yun 3H (FY-3H),Micro-Wave Humidity Sounder -2 (MWHS-2),Operational
+fy-3h,mwri-2,Feng-Yun 3H (FY-3H),Micro-Wave Radiation Imager 2 (MWRI-2),Operational
+fy-3h,mwts-3,Feng-Yun 3H (FY-3H),Micro-Wave Temperature Sounder - 3 (MWTS-3),Operational
+fy-3i,gnos-2,Feng Yun 3I (FY-3I),GNSS Radio Occultation Sounder - 2 (GNOS-2),Planned
+fy-3i,haoc,Feng Yun 3I (FY-3I),High Accuracy On-board Calibrator (HAOC),Planned
+fy-3i,mersi-rm,Feng Yun 3I (FY-3I),MERSI-Rainfall Measurement (MERSI-RM),Planned
+fy-3i,mwri-rm,Feng Yun 3I (FY-3I),Micro-Wave Radiation Imager for the Rainfall Mission (MWRI-RM),Planned
+fy-3i,pmr,Feng Yun 3I (FY-3I),Precipitation Measurement Radar (PMR),Planned
+fy-3i,sws-sem-nadd,Feng Yun 3I (FY-3I),Space Weather Suite / Space Environment Monitor / Neutral Atmospheric Density Detector (SWS/SEM/NADD),Planned
+fy-3j,enai,Feng-Yun 3J (FY-3J),Energetic Neutral Atom Imager (ENAI),Planned
+fy-3j,gnos-2,Feng-Yun 3J (FY-3J),GNSS Radio Occultation Sounder - 2 (GNOS-2),Planned
+fy-3j,hiras-2,Feng-Yun 3J (FY-3J),Hyperspectral Infrared Atmospheric Sounder - 2 (HIRAS-2),Planned
+fy-3j,mersi-ll,Feng-Yun 3J (FY-3J),Medium Resolution Spectral Imager - Low-Light (MERSI-LL),Planned
+fy-3j,mwhs-2,Feng-Yun 3J (FY-3J),Micro-Wave Humidity Sounder -2 (MWHS-2),Planned
+fy-3j,mwts-3,Feng-Yun 3J (FY-3J),Micro-Wave Temperature Sounder - 3 (MWTS-3),Planned
+fy-3j,sim-2,Feng-Yun 3J (FY-3J),Solar Irradiance Monitor - 2 (SIM-2),Planned
+fy-3j,ssim,Feng-Yun 3J (FY-3J),Solar Spectral Irradiance Monitor (SSIM),Planned
+fy-3j,windrad,Feng-Yun 3J (FY-3J),Wind Radar (WindRAD),Planned
+fy-3j,xeuvi,Feng-Yun 3J (FY-3J),Solar X-ray and Extreme Ultraviolet Imager (XEUVI),Planned
 fy-4a,agri,Feng-Yun - 4A (FY-4A),Advanced Geostationary Radiation Imager (AGRI),Operational
 fy-4a,giirs,Feng-Yun - 4A (FY-4A),Prototype Geostationary Interferometric Infrared Sounder (GIIRS),Operational
 fy-4a,lmi,Feng-Yun - 4A (FY-4A),Lightning Mapping Imager (LMI),Operational
@@ -376,6 +399,20 @@ sentinel-3a,sral,Sentinel-3A,Synthetic aperture Radar Altimeter (SRAL),Operation
 sentinel-3b,olci,Sentinel-3B,Ocean and Land Colour Imager (OLCI ),Operational
 sentinel-3b,slstr,Sentinel-3B,Sea and Land Surface Temperature Radiometer (SLSTR),Operational
 sentinel-3b,sral,Sentinel-3B,Synthetic aperture Radar Altimeter (SRAL),Operational
+sentinel-3c,doris,Sentinel-3C,Doppler Orbitography and Radiopositioning Integrated by Satellite (DORIS),Operational
+sentinel-3c,gps,Sentinel-3C,GPS Receiver (GPS),Operational
+sentinel-3c,lrr,Sentinel-3C,Laser Retro-Reflector (LRR),Operational
+sentinel-3c,mwr,Sentinel-3C,Micro-Wave Radiometer (MWR),Operational
+sentinel-3c,olci,Sentinel-3C,Ocean and Land Colour Imager (OLCI),Operational
+sentinel-3c,slstr,Sentinel-3C,Sea and Land Surface Temperature Radiometer (SLSTR),Operational
+sentinel-3c,sral,Sentinel-3C,Synthetic aperture Radar Altimeter (SRAL),Operational
+sentinel-3d,doris,Sentinel-3D,Doppler Orbitography and Radiopositioning Integrated by Satellite (DORIS),Operational
+sentinel-3d,gps,Sentinel-3D,GPS Receiver (GPS),Operational
+sentinel-3d,lrr,Sentinel-3D,Laser Retro-Reflector (LRR),Operational
+sentinel-3d,mwr,Sentinel-3D,Micro-Wave Radiometer (MWR),Operational
+sentinel-3d,olci,Sentinel-3D,Ocean and Land Colour Imager (OLCI),Operational
+sentinel-3d,slstr,Sentinel-3D,Sea and Land Surface Temperature Radiometer (SLSTR),Operational
+sentinel-3d,sral,Sentinel-3D,Synthetic aperture Radar Altimeter (SRAL),Operational
 sentinel-5p,tropomi,Sentinel-5 precursor (Sentinel-5P),Tropospheric Monitoring Instrument (TROPOMI),Operational
 sentinel-6a,gnss-ro,Sentinel-6A,Global Navigation Satellite System - Radio Occultation (GNSS-RO),Operational
 sentinel-6a,lra,Sentinel-6A,Laser Retroreflector Array (LRA),Operational

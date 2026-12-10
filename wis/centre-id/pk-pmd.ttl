@@ -6,4 +6,5 @@
 <pk-pmd> a skos:Concept ;
         rdfs:label "pk-pmd" ;
         skos:notation "pk-pmd" ;
-        dct:description "Pakistan Meteorological Department"@en .
+        dct:description "Pakistan Meteorological Department"@en ;
+        reg:status reg:statusStable .
